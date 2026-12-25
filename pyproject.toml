@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-simple-ollama"
 description = "AB Ollama sends a prompt and optional images to any Ollama server (local or LAN) and returns text: vision, IMAGE batches, thinking mode, model list via Connect. No extra pip packages."
-version = "1.3.0"
+version = "1.3.1"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
 classifiers = [
@@ -16,4 +16,5 @@ Documentation = "https://github.com/a-und-b/ComfyUI_Simple_Ollama/blob/main/READ
 [tool.comfy]
 PublisherId = "a-und-b"
 DisplayName = "AB Simple Ollama"
-Icon = ""
+Icon = "https://raw.githubusercontent.com/a-und-b/ComfyUI_Simple_Ollama/main/assets/icon.png"
+Banner = "https://raw.githubusercontent.com/a-und-b/ComfyUI_Simple_Ollama/main/assets/banner.png"
