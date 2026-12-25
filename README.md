@@ -2,8 +2,6 @@
 
 # AB Simple Ollama: local LLMs and vision models in ComfyUI
 
-**Send a prompt and an image to any Ollama server on your machine or network, get text back.**
-
 <br />
 
 [![Star this repo](https://img.shields.io/github/stars/a-und-b/ComfyUI_Simple_Ollama?style=for-the-badge&logo=github&label=Star&color=yellow)](https://github.com/a-und-b/ComfyUI_Simple_Ollama/stargazers)
@@ -16,7 +14,8 @@
 
 <br />
 
-![AB Ollama Connection and Load Image feed AB Ollama, which describes the fox image; Preview as Text shows the answer](example_workflows/ab-ollama-describe-image-preview.png)
+<img src="assets/banner-readme.png" align="top" width="100%" alt="AB Simple Ollama: Send a prompt and an image to any Ollama server on your machine or network, get text back.">
+<img src="example_workflows/ab-ollama-describe-image-preview.png" align="top" width="100%" alt="AB Ollama Connection and Load Image feed AB Ollama, which describes the fox image; Preview as Text shows the answer">
 
 ---
 
